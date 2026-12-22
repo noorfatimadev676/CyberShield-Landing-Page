@@ -1,0 +1,43 @@
+
+@media print {
+  .site-header,
+  .hero__actions,
+  .nav-toggle-label,
+  .skip-link {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+
+  .hero,
+  .placeholder-section {
+    color: #000;
+    background: #fff;
+  }
+
+  .hero__description,
+  .hero__trust,
+  .placeholder-section p {
+    color: #333;
+  }
+
+  .security-card {
+    color: #000;
+    background: #fff;
+    box-shadow: none;
+    border: 1px solid #999;
+  }
+
+  .security-card__top,
+  .security-card > p,
+  .security-card__bottom {
+    color: #333;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}

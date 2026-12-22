@@ -1,0 +1,316 @@
+
+@media (max-width: 850px) {
+
+  .site-header__inner {
+    min-height: 72px;
+  }
+
+  .nav-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .nav-toggle-label {
+    display: block;
+    order: 2;
+    padding: 0.5rem 0.8rem;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 1.4rem;
+  }
+
+  .nav-toggle:focus-visible + .nav-toggle-label {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 4px;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 1rem 1.25rem 1.5rem;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav-toggle:checked ~ .site-nav {
+    display: flex;
+  }
+
+  .site-nav > a:not(.button) {
+    padding: 1rem 0;
+  }
+
+  .site-nav .button {
+    margin-top: 0.75rem;
+  }
+
+  .hero__container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__description {
+    margin-inline: auto;
+  }
+
+  .hero__actions,
+  .hero__trust {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .container {
+    width: min(100% - 2rem, var(--container-width));
+  }
+
+  .hero__title {
+    letter-spacing: -1.5px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .button {
+    width: 100%;
+  }
+
+  .security-card {
+    padding: 1.5rem;
+  }
+
+}
+
+
+
+
+/* FEATURES RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+  .features__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 560px) {
+
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .feature-card {
+    padding: 1.5rem;
+  }
+
+  .feature-card p {
+    min-height: auto;
+  }
+
+}
+
+
+
+
+/* ABOUT RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+  .about__container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about__content {
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  .about__visual {
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 560px) {
+
+  .about__visual {
+    min-height: 380px;
+  }
+
+  .about__visual-card {
+    padding: 1.5rem;
+  }
+
+  .about__floating-badge {
+    right: 0;
+    bottom: 10px;
+    font-size: 0.8rem;
+  }
+
+  .about__content h2 {
+    font-size: 2rem;
+  }
+
+}
+
+
+
+
+/* =================================
+   PRICING RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+  .pricing__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .pricing-card--featured {
+    transform: none;
+  }
+
+  .pricing-card--featured:hover {
+    transform: translateY(-8px);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+    margin-inline: auto;
+    margin-top: 2.5rem;
+  }
+
+  .pricing-card {
+    padding: 1.6rem;
+  }
+
+  .pricing-card__price strong {
+    font-size: 3rem;
+  }
+
+  .pricing-card__header p {
+    min-height: auto;
+  }
+
+}
+
+
+
+
+/* =========================================
+   CONTACT RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .contact__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__info {
+    min-height: auto;
+  }
+
+  .contact__details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact__assurance {
+    max-width: 500px;
+  }
+
+  .site-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .contact__intro {
+    margin-bottom: 2.5rem;
+  }
+
+  .contact__info {
+    padding: 1.5rem;
+    gap: 2rem;
+  }
+
+  .contact__details {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__form-wrap {
+    padding: 1.4rem;
+  }
+
+  .contact-form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__form-heading {
+    align-items: flex-start;
+  }
+
+  .site-footer__main {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .site-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+
+
+
+/* =========================================
+   ANIMATION RESPONSIVE OPTIMIZATION
+========================================= */
+
+@media (max-width: 600px) {
+
+  .security-card__shield,
+  .about__floating-badge {
+    animation-duration: 6s;
+  }
+
+  .feature-card:hover,
+  .pricing-card:hover {
+    transform: translateY(-4px);
+  }
+
+}
